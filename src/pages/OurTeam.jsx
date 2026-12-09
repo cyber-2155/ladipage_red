@@ -18,13 +18,6 @@ const OurTeam = () => {
             featured: true
         },
         {
-            id: 2,
-            name: 'Michael Wayne',
-            role: 'CEH - Dir of Cybersecurity',
-            image: '/Michael Wayne - CEH-Dir of Cybersecurity (1).png',
-            featured: false
-        },
-        {
             id: 3,
             name: 'Chris',
             image: '/Chris.png',

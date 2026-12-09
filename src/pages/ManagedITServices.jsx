@@ -191,7 +191,7 @@ const ManagedITServices = () => {
             title: "Managed IT Support"
         },
         {
-            quote: "Michael was awesome. He confirmed it was a phishing attempt and his team updated the DMARC records in our email. Select Tech switched us to a managed IT plan to better protect us and save us money. Five Stars guys - Thank you.",
+            quote: "Select Tech was awesome. Their team confirmed it was a phishing attempt and updated the DMARC records in our email. Select Tech switched us to a managed IT plan to better protect us and save us money. Five Stars guys - Thank you.",
             author: "Wayne R.",
             title: "Phishing Email Protection"
         },
